@@ -56,4 +56,4 @@ This tool demonstrates how cybersecurity principles like **hashing, API security
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/password-security-tool.git
+git clone https://github.com/cyberdood33/password-security-tool-.git
